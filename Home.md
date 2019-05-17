@@ -1,0 +1,1 @@
+Welcome to the Periodic Table Wiki! Here I will put random things here such as what I am planning to do or whether or not I'm abandoning this project because I have better things to do.
