@@ -29,4 +29,4 @@ So the periodic table is hopefully intuitive enough, but I'll put down the funct
 
 ### Calculating Molar Mass
   
-  Lmao cant be a molar mass calculator if it can't calculate molar mass. The specifics on how it does that may be on another page but for not it calculates it pretty accurately I would say ;).
+  Lmao cant be a molar mass calculator if it can't calculate molar mass. The specifics on how it does that may be on another page but for now  I would say it calculates it pretty accurately ;).
