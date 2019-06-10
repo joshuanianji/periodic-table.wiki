@@ -15,4 +15,4 @@ Anyways I'm going to list off a few things I would like to see in this project l
 * Making the user able to do something like hold shift and press down elements of the periodic table and add that element to the molar mass calculator (Shoutout to that one dude in Exchange.js who mentioned that to me)
 * Support for O-Chem (another shoutout to Exchange.js) though I haven't learned that yet.
 * Chemical Equation Balancing (using matrices! Supposedly we can do that and I think that's super cool)
-* Inputting the chem equations directly with Latex (using [MathQuill](http://mathquill.com/) and maybe looking at [this dude's](https://github.com/bengolds/mathquelm) Mathquill port to Elm. Man that seems complicated.
+* Inputting the chem equations directly with Latex (using [MathQuill](http://mathquill.com/) and maybe looking at [this dude's](https://github.com/bengolds/mathquelm) Mathquill port to Elm. It seems complicated though. 
